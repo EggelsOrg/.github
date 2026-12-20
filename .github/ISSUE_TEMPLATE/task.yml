@@ -3,6 +3,11 @@ description: A small, concrete unit of work
 title: "[Task]: "
 labels: ["task"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        A task can be done, reviewed and closed on its own.
+        See the [issue guidelines](https://github.com/EggelsOrg/.github/blob/main/.github/ISSUE_GUIDELINES.md) for when to split off a task.
   - type: textarea
     id: description
     attributes:
@@ -15,13 +20,13 @@ body:
     id: epic
     attributes:
       label: Related epic
-      description: Link to the epic this task belongs to (optional).
+      description: Link to the epic this task belongs to (optional). Also add this task as a sub-issue of that epic.
       placeholder: "#1"
   - type: textarea
     id: acceptance
     attributes:
       label: Acceptance criteria
-      description: How do we know this task is done?
+      description: How do we know this task is done? Include the documentation this task updates.
       placeholder: |
         - [ ] Criterion 1
         - [ ] Criterion 2
