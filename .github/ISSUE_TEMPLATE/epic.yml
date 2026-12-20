@@ -1,13 +1,12 @@
 name: Epic
-description: A large body of work, broken down into smaller tasks
+description: A step of a larger effort, made of several tasks
 title: "[Epic]: "
 labels: ["epic"]
 body:
   - type: markdown
     attributes:
       value: |
-        An epic is one real step of a larger effort that needs two or more tasks.
-        See the [issue guidelines](https://github.com/EggelsOrg/.github/blob/main/.github/ISSUE_GUIDELINES.md) for when to create an epic and how to cut the work.
+        Before creating an epic, read the [issue guidelines](https://github.com/EggelsOrg/.github/blob/main/.github/ISSUE_GUIDELINES.md).
   - type: textarea
     id: goal
     attributes:
@@ -39,7 +38,7 @@ body:
     id: tasks
     attributes:
       label: Related tasks
-      description: Link to the tasks that belong to this epic, in dependency order. Also add them as sub-issues.
+      description: Link to the tasks that belong to this epic.
       placeholder: |
         - #1
         - #2

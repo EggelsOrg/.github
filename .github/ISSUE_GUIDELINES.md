@@ -9,15 +9,15 @@ A repository can override this file by adding its own `.github/ISSUE_GUIDELINES.
 ## Kinds of issues
 
 Each kind has its own template in `.github/ISSUE_TEMPLATE/`. The template defines
-the fields; this section defines when to use it.
+the fields; this file defines when to use it.
 
-| Kind          | Use it for                                                          |
-|---------------|---------------------------------------------------------------------|
-| Epic          | One real step of a larger effort that needs two or more tasks       |
-| Task          | A concrete unit of work that can be done, reviewed and closed alone |
-| Feature       | A proposal for new behaviour that is not yet planned                |
-| Bug           | Something that does not work as intended                            |
-| Documentation | A documentation gap that is not part of another task                |
+| Kind          | Use it for                                                 |
+|---------------|------------------------------------------------------------|
+| Epic          | One step of a larger effort (see "When to create an epic") |
+| Task          | One unit of work (see "When to split off a child")         |
+| Feature       | A proposal for new behaviour that is not yet planned       |
+| Bug           | Something that does not work as intended                   |
+| Documentation | A documentation gap that is not part of another task       |
 
 A feature request describes a problem. Once it is accepted and planned, it
 becomes a task, or an epic with tasks if it is large.

@@ -6,8 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        A task can be done, reviewed and closed on its own.
-        See the [issue guidelines](https://github.com/EggelsOrg/.github/blob/main/.github/ISSUE_GUIDELINES.md) for when to split off a task.
+        Before creating a task, read the [issue guidelines](https://github.com/EggelsOrg/.github/blob/main/.github/ISSUE_GUIDELINES.md).
   - type: textarea
     id: description
     attributes:
@@ -20,13 +19,13 @@ body:
     id: epic
     attributes:
       label: Related epic
-      description: Link to the epic this task belongs to (optional). Also add this task as a sub-issue of that epic.
+      description: Link to the epic this task belongs to (optional).
       placeholder: "#1"
   - type: textarea
     id: acceptance
     attributes:
       label: Acceptance criteria
-      description: How do we know this task is done? Include the documentation this task updates.
+      description: How do we know this task is done?
       placeholder: |
         - [ ] Criterion 1
         - [ ] Criterion 2
