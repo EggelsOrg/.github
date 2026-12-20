@@ -2,8 +2,8 @@
 
 Default community health files for all my GitHub repositories.
 
-This repository holds the default issue templates, pull request template,
-contributing guidelines, security policy and code of conduct. GitHub
+This repository holds the default issue templates, issue guidelines, pull
+request template, contributing guidelines, security policy and code of conduct. GitHub
 automatically uses these for any of my repositories that do not define their
 own versions.
 
@@ -11,7 +11,8 @@ own versions.
 
 | Path | Purpose |
 | --- | --- |
-| `.github/ISSUE_TEMPLATE/` | Default issue templates (bug report, feature request) |
+| `.github/ISSUE_TEMPLATE/` | Default issue templates (bug, feature, epic, task, documentation) |
+| `.github/ISSUE_GUIDELINES.md` | How to split work into epics and tasks, and link them |
 | `.github/PULL_REQUEST_TEMPLATE.md` | Default pull request template |
 | `.github/CONTRIBUTING.md` | How to contribute |
 | `.github/SECURITY.md` | How to report security issues |

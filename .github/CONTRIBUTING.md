@@ -18,4 +18,5 @@ Thanks for contributing!
 
 ## Reporting issues
 
-Use the issue templates. For security issues, see `SECURITY.md`.
+Use the issue templates. For how to structure work into epics and tasks, see
+`ISSUE_GUIDELINES.md`. For security issues, see `SECURITY.md`.

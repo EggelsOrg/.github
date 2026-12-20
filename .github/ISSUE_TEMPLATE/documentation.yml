@@ -1,5 +1,5 @@
 name: Documentation
-description: Request or improve documentation
+description: Use this for a documentation gap that is not part of another task
 title: "[Docs]: "
 labels: ["documentation"]
 body:

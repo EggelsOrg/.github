@@ -1,12 +1,14 @@
 name: Epic
-description: A large body of work, broken down into smaller tasks
+description: Use this for one step of a larger effort that needs two or more tasks
 title: "[Epic]: "
 labels: ["epic"]
 body:
   - type: markdown
     attributes:
       value: |
-        An epic is a large body of work that can be broken down into smaller tasks.
+        An epic groups the tasks of one step of a larger effort. Do not create an epic for a
+        single task; create the task alone. For how to split an effort into epics and tasks,
+        see the [issue guidelines](https://github.com/EggelsOrg/.github/blob/main/.github/ISSUE_GUIDELINES.md).
   - type: textarea
     id: goal
     attributes:
