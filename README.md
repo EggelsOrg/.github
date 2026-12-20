@@ -12,7 +12,7 @@ own versions.
 | Path | Purpose |
 | --- | --- |
 | `.github/ISSUE_TEMPLATE/` | Default issue templates (bug, feature, epic, task, documentation) |
-| `.github/ISSUE_GUIDELINES.md` | How to structure work into epics and tasks |
+| `.github/ISSUE_GUIDELINES.md` | How to split work into epics and tasks, and link them |
 | `.github/PULL_REQUEST_TEMPLATE.md` | Default pull request template |
 | `.github/CONTRIBUTING.md` | How to contribute |
 | `.github/SECURITY.md` | How to report security issues |

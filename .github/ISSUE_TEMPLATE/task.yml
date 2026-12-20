@@ -1,12 +1,16 @@
 name: Task
-description: A small, concrete unit of work
+description: Use this for a unit of work that can be done, reviewed and closed on its own
 title: "[Task]: "
 labels: ["task"]
 body:
   - type: markdown
     attributes:
       value: |
-        Before creating a task, read the [issue guidelines](https://github.com/EggelsOrg/.github/blob/main/.github/ISSUE_GUIDELINES.md).
+        A task can be picked up by one person, delivered in its own pull request, checked
+        against its own acceptance criteria and closed without waiting for other tasks. Work
+        that only makes sense together with the rest of a task is a checklist item in that
+        task, not a task of its own. For how tasks fit into epics, see the
+        [issue guidelines](https://github.com/EggelsOrg/.github/blob/main/.github/ISSUE_GUIDELINES.md).
   - type: textarea
     id: description
     attributes:

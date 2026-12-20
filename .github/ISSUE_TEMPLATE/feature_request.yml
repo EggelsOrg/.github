@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest an idea for this project
+description: Use this to propose new behaviour that is not yet planned
 title: "[Feature]: "
 labels: ["enhancement"]
 body:
