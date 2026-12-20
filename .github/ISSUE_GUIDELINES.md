@@ -8,8 +8,9 @@ A repository can override this file by adding its own `.github/ISSUE_GUIDELINES.
 
 ## Kinds of issues
 
-Each kind has its own template in `.github/ISSUE_TEMPLATE/`. The template defines
-the fields; this file defines when to use it.
+Each kind has its own template in `.github/ISSUE_TEMPLATE/`. Pick the template
+by the kind of the issue, using the table below. The template defines the
+fields; this file defines when to use it.
 
 | Kind          | Use it for                                                 |
 |---------------|------------------------------------------------------------|
@@ -64,6 +65,8 @@ with the rest of that task.
 
 ## Linking and ordering
 
+- **No orphans.** An issue that belongs to an epic is always linked to it. An
+  issue stays without a parent only when it truly stands alone.
 - Link each task to its epic with GitHub's **sub-issue** relation.
 - Also fill in the template's link field (the epic's "Related tasks", the
   task's "Related epic"). The sub-issue relation and the template text must
